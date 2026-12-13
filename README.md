@@ -1,6 +1,18 @@
 # IberoPrint3D: Information Security Risk Assessment and Treatment
 
-AGRSI 2026–2027, Group 6 (profile G06).
+AGRSI 2026–2027, Group 6 (profile G06): André Crispim, Francisco Dias, João Azevedo and Tiago Freitas.
+
+## Submission
+
+One ZIP on Moodle by 13 Dec 2026, 23:59, with three files named as in the brief:
+
+| File in the ZIP | Source in this repository |
+|---|---|
+| `Report.pdf` | Built from `report/` (17 pages: cover, 10 main-text pages, references and Appendices A–E). |
+| `Calculations.xlsx` | `workbook/Calculations.xlsx` (sheets Inputs, Risks and Recommendations). |
+| `CiberCheckUp_Resultados.pdf` | `cibercheckup/CiberCheckUp_Resultados.pdf` (the tool export of 4 Dec 2026). |
+
+The oral discussion is on 17 Dec 2026.
 
 ## Repository layout
 
@@ -9,12 +21,12 @@ AGRSI 2026–2027, Group 6 (profile G06).
 | `report/` | The LaTeX report: the main work (see below). |
 | `workbook/` | `Calculations.xlsx` (the workbook we submit) and the supporting workbooks `Additional_info.xlsx`, `Part1_Risk_Register.xlsx` and `Part3_Recommendations.xlsx`. |
 | `cibercheckup/` | The CiberCheckUp export (`CiberCheckUp_Resultados.pdf`, submitted as evidence), the full result image and the evidence for each answer. |
-| `course-material/` | The assignment brief and the QNRCS (English edition). |
+| `course-material/` | The assignment brief, the QNRCS (English edition) and the CNCS capability assessment framework (QACC). |
 | `oral-discussion/` | Tips for the oral discussion on 17 Dec. |
 | `drafts/` | The Markdown and Word drafts of each part, written before the LaTeX report. Kept for reference; the report is now the source. |
 | `archive/` | Old notes, sources and scripts that are no longer used, waiting for the group to confirm they can be deleted (see `archive/README.md`). |
 
-`TODO.md` lists what is left to do before submission.
+`TODO.md` lists the improvements we noted but left out of the submitted version.
 
 ## Report
 
