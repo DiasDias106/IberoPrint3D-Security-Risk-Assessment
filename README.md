@@ -1,32 +1,21 @@
 # IberoPrint3D: Information Security Risk Assessment and Treatment
 
-AGRSI 2026–2027, Group 6 (profile G06): André Crispim, Francisco Dias, João Azevedo and Tiago Freitas.
+An information security risk assessment and treatment plan for IberoPrint3D, a 3D-printing company case study. The work follows the ISO/IEC 27005:2022 risk management process: it ranks nine risk scenarios, evaluates additional controls and three recommendations with cost-benefit analysis and a 5-year NPV, and assesses the company's cybersecurity capability with the CNCS CiberCheckUp and the Portuguese National Cybersecurity Framework (QNRCS).
 
-## Submission
-
-One ZIP on Moodle by 13 Dec 2026, 23:59, with three files named as in the brief:
-
-| File in the ZIP | Source in this repository |
-|---|---|
-| `Report.pdf` | Built from `report/` (17 pages: cover, 10 main-text pages, references and Appendices A–E). |
-| `Calculations.xlsx` | `workbook/Calculations.xlsx` (sheets Inputs, Risks and Recommendations). |
-| `CiberCheckUp_Resultados.pdf` | `cibercheckup/CiberCheckUp_Resultados.pdf` (the tool export of 4 Dec 2026). |
-
-The oral discussion is on 17 Dec 2026.
+The deliverables are the report (`report/`, built to `Report.pdf`), the calculations workbook (`workbook/Calculations.xlsx`) and the CiberCheckUp export (`cibercheckup/CiberCheckUp_Resultados.pdf`).
 
 ## Repository layout
 
 | Folder | Contents |
 |---|---|
 | `report/` | The LaTeX report: the main work (see below). |
-| `workbook/` | `Calculations.xlsx` (the workbook we submit) and the supporting workbooks `Additional_info.xlsx`, `Part1_Risk_Register.xlsx` and `Part3_Recommendations.xlsx`. |
-| `cibercheckup/` | The CiberCheckUp export (`CiberCheckUp_Resultados.pdf`, submitted as evidence), the full result image and the evidence for each answer. |
-| `course-material/` | The assignment brief, the QNRCS (English edition) and the CNCS capability assessment framework (QACC). |
-| `oral-discussion/` | Tips for the oral discussion on 17 Dec. |
+| `workbook/` | `Calculations.xlsx` (the main calculations workbook) and the supporting workbooks `Additional_info.xlsx`, `Part1_Risk_Register.xlsx` and `Part3_Recommendations.xlsx`. |
+| `cibercheckup/` | The CiberCheckUp export (`CiberCheckUp_Resultados.pdf`), the full result image and the evidence for each answer. |
+| `course-material/` | The case brief, the QNRCS (English edition) and the CNCS capability assessment framework (QACC). |
 | `drafts/` | The Markdown and Word drafts of each part, written before the LaTeX report. Kept for reference; the report is now the source. |
-| `archive/` | Old notes, sources and scripts that are no longer used, waiting for the group to confirm they can be deleted (see `archive/README.md`). |
+| `archive/` | Old notes, sources and scripts that are no longer used, kept for reference only (see `archive/README.md`). |
 
-`TODO.md` lists the improvements we noted but left out of the submitted version.
+`TODO.md` lists possible further improvements.
 
 ## Report
 
@@ -34,7 +23,7 @@ The report source is in `report/`:
 
 - `Report.tex`: the main file; it only lists the sections in order.
 - `style.tex`: the shared look (fonts, colours, headings, header and footer, tables). Change the style here, not in the section files.
-- `sections/`: one file per section and appendix, with its owner named at the top. Edit these.
+- `sections/`: one file per section and appendix. Edit these.
 - `figures/`: images used by the report.
 
 ### Compiling the report

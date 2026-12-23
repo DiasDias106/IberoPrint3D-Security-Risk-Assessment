@@ -1,4 +1,4 @@
-# To do before submission
+# Possible improvements
 
 ## Clarity pass over the whole report (do this last)
 
@@ -9,7 +9,6 @@ Once the content of every section is final, reread the whole report (`report/sec
 - Change wording only: keep every number, decision and reference as it is.
 - Keep each rewrite about the same length: the main text must stay within 10 pages.
 - Keep the underlined key phrases (`\key{...}`) meaningful after the rewrite.
-- One commit per section, so each owner can review their own part.
 
 Known examples to start with:
 

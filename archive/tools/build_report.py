@@ -136,7 +136,7 @@ for _ in range(6):
 p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 r = p.add_run("IberoPrint3D: Information Security Risk Assessment and Treatment"); r.bold = True; r.font.size = Pt(20)
 p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-r = p.add_run("Análise e Gestão do Risco em Sistemas de Informação (AGRSI) 2026–2027"); r.font.size = Pt(13)
+r = p.add_run("Information Systems Risk Analysis and Management (AGRSI) 2026–2027"); r.font.size = Pt(13)
 p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 r = p.add_run("Group 6, profile G06: 85 pieces/day, €3,000 per disclosed project, €25,000 budget per recommendation"); r.font.size = Pt(11)
 doc.add_paragraph()
